@@ -1,0 +1,31 @@
+database,reference,source_label,canonical_label,basis
+A,2,A-SW3-2,SW3-2,Report prefix
+A,2,A-SW4-2,SW4-2,Report prefix
+A,2,A-SO3-2,SO3-2,Report prefix
+A,2,A-SO3-3,SO3-3,Report prefix
+A,2,A-SO3-4,SO3-4,Report prefix
+A,2,A-SO4-2,SO4-2,Report prefix
+A,2,A-SO4-3,SO4-3,Report prefix
+A,6,SO34,SO3-4,Missing label punctuation
+A,19,A-Ul-C-17,A-U1-C-17,Letter l for digit 1
+A,19,A-Ul-C-20,A-U1-C-20,Letter l for digit 1
+A,19,A-Ul-S-17,A-U1-S-17,Letter l for digit 1
+A,19,A-Ul-S-20,A-U1-S-20,Letter l for digit 1
+A,59,A245W,245W,Report prefix
+A,59,A290W,290W,Report prefix
+A,81,W-l,W-1,Letter l for digit 1
+A,82,Cl,C1,Letter l for digit 1
+A,86,A145,145,Report prefix
+A,86,A245a,245a,Report prefix
+A,86,A245b,245b,Report prefix
+A,86,A290a,290a,Report prefix
+A,86,A290b,290b,Report prefix
+A,86,A345,345,Report prefix
+A,86,B290,290,Report prefix
+A,86,B390,390,Report prefix
+A,95,C-ll,C-11,Letter l for digit 1
+A,87,Z645,Z6-45,Missing label punctuation
+B,49,S-l,S-1,Letter l for digit 1
+B,49,US-l,US-1,Letter l for digit 1
+B,49,UW-l,UW-1,Letter l for digit 1
+A,81,S-l,S-1,Letter l for digit 1
